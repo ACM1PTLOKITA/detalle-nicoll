@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Nicoll 💜</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="heart">💜</div>
+        <p>Cargando nuestro amor...</p>
+    </div>
+
+    <!-- PANTALLA DE ACCESO -->
+    <section id="login-screen">
+        <div class="login-box">
+            <span class="emoji-top">🔐</span>
+            <h1>Para mi niña, Nicoll 💜</h1>
+            <p>He preparado un espacio solo para nosotros. Ingresa nuestra clave especial para entrar.</p>
+            <input type="password" id="password" placeholder="Tu fecha favorita o nuestra clave">
+            <button onclick="checkPassword()">Descubrir Detalle ✨</button>
+            <p id="hint"></p>
+        </div>
+    </section>
+
+    <!-- SITIO PRINCIPAL -->
+    <main id="main-site">
+        
+        <!-- HERO SECTION -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="title">Nicoll 💜</h1>
+                <div class="counter">
+                    <span class="days-num">249</span>
+                    <span class="days-text">Días de pura felicidad</span>
+                </div>
+                <p class="hero-phrase">"Cada segundo a tu lado es un regalo que cuido con el alma."</p>
+                <div class="scroll-indicator">⬇ Desliza con amor</div>
+            </div>
+        </header>
+
+        <!-- SECCIÓN MÚSICA -->
+        <section class="section">
+            <h2 class="section-title">Nuestra Banda Sonora 🎶</h2>
+            <div class="music-container">
+                <div class="music-buttons">
+                    <button class="btn-music" onclick="playSong('music/song1.mp3')">
+                        <span class="icon">💜</span> Canción 1
+                    </button>
+                    <button class="btn-music" onclick="playSong('music/song2.mp3')">
+                        <span class="icon">🌙</span> Canción 2
+                    </button>
+                    <button class="btn-music" onclick="playSong('music/song3.mp3')">
+                        <span class="icon">✨</span> Canción 3
+                    </button>
+                </div>
+                <div class="player-wrapper">
+                    <audio id="player" controls></audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORIA -->
+        <section class="section grey-bg">
+            <h2 class="section-title">Momentos Inolvidables ✨</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time-date">08/08/25</div>
+                    <div class="time-content">
+                        <h3>El inicio de todo 💜</h3>
+                        <p>El día que nuestra mirada cambió el rumbo de mi vida para siempre.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time-date">13/03/26</div>
+                    <div class="time-content">
+                        <h3>Grabado en el corazón 🌙</h3>
+                        <p>Un momento mágico que me recordó por qué te elijo cada día.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARTAS -->
+        <section class="section">
+            <h2 class="section-title">Cartas desde mi alma 💌</h2>
+            <div class="letters-grid">
+                <article class="letter-envelope">
+                    <details>
+                        <summary>Carta para mi futura esposa 💜</summary>
+                        <div class="letter-body">
+                            <p>Hola amor,</p>
+                            <p>Nunca fui muy bueno con las palabras, pero contigo todo fluye. Eres la primera persona con la que realmente sueño despierto imaginando una familia y una vida entera juntos.</p>
+                            <p>Sé que me faltan detalles, pero te prometo que mi prioridad es hacerte la mujer más feliz del mundo. Te amo por siempre.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="letter-envelope">
+                    <details>
+                        <summary>En la distancia... 🌙</summary>
+                        <div class="letter-body">
+                            <p>Mi cielo,</p>
+                            <p>Estar lejos es difícil, pero me hace valorar cada mensaje y cada llamada. Lamento los errores pasados, pero mi compromiso contigo es más fuerte que cualquier kilómetro.</p>
+                            <p>Confía en nosotros, porque yo confío plenamente en lo que siento por ti.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="letter-envelope">
+                    <details>
+                        <summary>Siempre Juntos 🤍</summary>
+                        <div class="letter-body">
+                            <p>Amor mío,</p>
+                            <p>A pesar de las tormentas, siempre sale el sol si estamos tomados de la mano. Me encanta cómo me quieres, cómo me besas y la paz que me das.</p>
+                            <p>Vamos a superar todo, lo prometo. Siempre tú y yo.</p>
+                        </div>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <!-- LO QUE AMO -->
+        <section class="section purple-light">
+            <h2 class="section-title">Lo que me enamora de ti 😍</h2>
+            <div class="love-tags">
+                <span class="tag">Tu sonrisa</span>
+                <span class="tag">Tu mirada infinita</span>
+                <span class="tag">Tu dulce voz</span>
+                <span class="tag">Cómo me cuidas</span>
+                <span class="tag">Tus hermosos ojos</span>
+                <span class="tag">Tu locura única</span>
+                <span class="tag">Tu gran corazón</span>
+                <span class="tag">Lo que sientes por mí</span>
+                <span class="tag">Tu forma de hablar</span>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section class="section">
+            <h2 class="section-title">Nuestros Recuerdos 📸</h2>
+            <div class="gallery-wrapper">
+                <div class="gallery-scroll">
+                    <img src="img/foto1.jpg" alt="Recuerdo 1">
+                    <img src="img/foto2.jpg" alt="Recuerdo 2">
+                    <img src="img/foto3.jpg" alt="Recuerdo 3">
+                    <img src="img/foto4.jpg" alt="Recuerdo 4">
+                    <img src="img/foto5.jpg" alt="Recuerdo 5">
+                    <img src="img/foto6.jpg" alt="Recuerdo 6">
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL -->
+        <footer class="final-section">
+            <div class="final-box">
+                <h2>Gracias por existir, Nicoll 💜</h2>
+                <p>Por estos 249 días y por todos los que vendrán...</p>
+                <h1 class="te-amo">TE AMO MAS QUE A NADA</h1>
+                <div class="floating-hearts">💜 ✨ 💜</div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
